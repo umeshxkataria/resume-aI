@@ -125,7 +125,7 @@ const EmployerDashboard = ({ user, onLogout }) => {
                 <Plus className="w-4 h-4 mr-2" /> Post a Job
               </Button>
             </DialogTrigger>
-            <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
+            <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto" aria-describedby="job-posting-form">
               <DialogHeader>
                 <DialogTitle>Post a New Job</DialogTitle>
               </DialogHeader>
